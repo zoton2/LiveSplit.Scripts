@@ -631,7 +631,7 @@ start
 	// For "Resume Game" using the community save, done on the same frame as the reset, we need to check that we're (probably) at the start of a new run.
 	else if (current.newGame == 1 && current.coinsTotal == 0 && current.activeMission == 0 && current.activeLevel == 0
 		&& current.mainMenu == 1 && current.gameState == 8 && old.gameState == 2) {
-		vars.onStart(40.9F); // Offset to start the timer at.
+		vars.onStart(40.6F); // Offset to start the timer at.
 		return true;
 	}
 
